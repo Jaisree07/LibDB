@@ -489,7 +489,7 @@ void bulkImportBooks() {
             attempts--;
             if (attempts == 0) {
                 cout << "Trying fallback path..." << endl;
-                filename = "C:\\Users\\ashwin.kaliraj\\OneDrive - psiog.com\\Desktop\\DBL\\books.csv";
+                filename = "books.csv";
                 file.open(filename);
                 if (!file.is_open()) {
                     cout << "Failed to open " << filename << ": " << strerror(errno) << endl;
